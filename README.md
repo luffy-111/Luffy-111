@@ -1,112 +1,84 @@
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B1220,55:102A43,100:164E63&amp;height=140&amp;section=header&amp;text=Qiang_A&amp;fontSize=46&amp;fontColor=EAF6FF&amp;desc=Java%20Backend%20%7C%20Python%20AI%20Agent&amp;descAlignY=78&amp;descSize=16" width="100%" alt="Qiang_A — Java Backend | Python AI Agent" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,55:102A43,100:164E63&height=190&section=header&text=Qiang_A&fontSize=54&fontColor=EAF6FF&animation=fadeIn&desc=Java%20Backend%20%7C%20Python%20AI%20Agent%20Development&descAlignY=74&descSize=17" width="100%" />
+**计算机科学与技术本科生 · Java 后端 & Python AI Agent 应用开发**
 
-### 你好，我是 Qiang_A 👋
-
-**计算机科学与技术专业本科生 · 专注 Java 后端与 Python AI Agent 应用开发**
-
-*Computer Science Undergraduate · Java Backend & AI Agent Development*
-
-<p>
-  <a href="https://github.com/luffy-111">
-    <img src="https://img.shields.io/badge/GitHub-luffy--111-181717?style=flat-square&logo=github" alt="GitHub" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20AI%20Agent-0E7490?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/Status-Undergraduate-2563EB?style=flat-square" alt="Undergraduate" />
-</p>
+西安交通大学城市学院 · 2024 级 · 2028 届
 
 </div>
 
----
+## 关于我 | About Me
 
-## 👨‍💻 关于我 | About Me
+专注于后端工程与 AI Agent 应用开发，关注如何将大语言模型的能力转化为可运行、可验证、可维护的业务系统。
 
-- 🎓 西安交通大学城市学院 · 计算机科学与技术 · 2024 级本科生
-- 🎯 关注方向：**Java 后端开发、AI 应用开发、Agent 工程**
-- 🧩 主要使用 **Java / Python** 构建后端服务与智能体应用
-- 🔍 关注工程实践：系统架构、工具调用、RAG、运行时持久化与自动化测试
-- 🌱 持续学习 LLM 应用工程、Agent Runtime 与服务部署
+目前主要探索 Agent Runtime、Tool Calling、RAG 与后端服务工程化，面向 AI 应用开发及 Agent 开发实习持续积累项目经验。
 
-我更关注把技术真正落到可运行、可验证、可维护的项目中。
+## 核心项目 | Featured Projects
 
-> I build backend systems and AI agent applications, with an emphasis on practical engineering.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/luffy-111/shop-pilot-ai">ShopPilot AI</a></h3>
+<p><strong>AI 智能电商运营平台</strong></p>
+<p><img src="https://img.shields.io/badge/v1.1.0-稳定维护-0E7490?style=flat-square" alt="v1.1.0 稳定维护" /></p>
+<p>Java 后端与 Python Agent 双服务协作，将智能体能力接入电商运营业务。</p>
+<ul>
+<li>真实 LLM Tool Calling 与 RAG</li>
+<li>跨服务执行、状态持久化与故障恢复</li>
+<li>自动化测试、生产部署与版本发布</li>
+</ul>
+<p><code>Spring Boot</code> <code>FastAPI</code> <code>MySQL</code> <code>Redis</code> <code>Qdrant</code></p>
+<p><a href="https://github.com/luffy-111/shop-pilot-ai">查看项目 →</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/luffy-111/TaskForge-AI">TaskForge AI</a></h3>
+<p><strong>自主智能体任务执行系统</strong></p>
+<p><img src="https://img.shields.io/badge/Status-持续迭代-2563EB?style=flat-square" alt="持续迭代" /></p>
+<p>围绕任务规划、工具执行与运行时治理构建可追踪、可恢复的 Agent 应用。</p>
+<ul>
+<li>Agent Planning 与 Tool Registry</li>
+<li>执行持久化与 Fenced Checkpoint</li>
+<li>异步后端服务与自动化测试</li>
+</ul>
+<p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Redis</code> <code>Vue 3</code></p>
+<p><a href="https://github.com/luffy-111/TaskForge-AI">查看项目 →</a></p>
+</td>
+</tr>
+</table>
 
-## 🛠️ 技术栈 | Tech Stack
+## 技术栈 | Tech Stack
 
-**Languages & Backend**
+| 方向 | 技术与实践 |
+| :--- | :--- |
+| 后端开发 | Java · Python · Spring Boot · MyBatis · FastAPI |
+| AI 应用 | LLM · Agent Runtime · Tool Calling · RAG · Qdrant |
+| 数据存储 | MySQL · PostgreSQL · Redis |
+| 工程工具 | Docker · Linux · Git · Maven |
+| 前端开发 | Vue 3 · TypeScript |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,spring,fastapi,maven" alt="Java, Python, Spring, FastAPI, Maven" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,python,spring,fastapi,mysql,postgres,redis,docker,linux,git,maven,vue,typescript&amp;perline=13" alt="Java, Python, Spring, FastAPI, MySQL, PostgreSQL, Redis, Docker, Linux, Git, Maven, Vue, TypeScript" />
 </p>
 
-**Database & Infrastructure**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,redis,postgres,docker,linux,git" alt="MySQL, Redis, PostgreSQL, Docker, Linux, Git" />
-</p>
-
-**AI & Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vue,typescript" alt="Vue, TypeScript" />
-  <img src="https://img.shields.io/badge/LLM%20%26%20Agent-应用开发-0E7490?style=flat-square" alt="LLM and Agent" />
-  <img src="https://img.shields.io/badge/RAG-Qdrant-DC6B35?style=flat-square" alt="RAG and Qdrant" />
-  <img src="https://img.shields.io/badge/Tool%20Calling-工具调用-2563EB?style=flat-square" alt="Tool Calling" />
-</p>
-
-## 🚀 核心项目 | Featured Projects
-
-### 1. [ShopPilot AI](https://github.com/luffy-111/shop-pilot-ai)
-
-**基于 Java + Python 的 AI 智能电商运营平台**
-
-一个面向电商运营场景的智能应用项目，采用 Java 后端与 Python Agent 服务协作的架构。
-
-- **服务架构：** Spring Boot + FastAPI
-- **数据与基础设施：** MySQL、Redis、Qdrant
-- **AI 能力：** LLM Tool Calling、RAG、业务数据检索与分析
-- **工程实践：** 跨服务执行链路、执行状态持久化、故障恢复与自动化测试
-- **项目状态：** `v1.1.0` 已发布，进入稳定维护阶段
-
-### 2. [TaskForge AI](https://github.com/luffy-111/TaskForge-AI)
-
-**面向复杂任务执行的 Python Agent 系统**
-
-一个围绕自主规划、工具执行、状态检查与运行时持久化构建的 Agent 应用。
-
-- **后端：** Python、FastAPI
-- **数据与基础设施：** PostgreSQL、Redis
-- **前端：** Vue 3、TypeScript
-- **核心实践：** Agent Planning、Tool Registry、执行持久化、Fenced Checkpoint
-- **设计目标：** 构建可追踪、可恢复、可持续迭代的 Agent 执行系统
-
----
-
-## 📚 近期关注 | Currently Exploring
-
-- **LLM Application Engineering**：模型接入、结构化输出、Tool Calling
-- **Agent Systems**：任务规划、工具编排、执行状态管理
-- **RAG**：知识检索、向量数据库、检索链路优化
-- **Backend Engineering**：服务治理、数据一致性、可观测性与部署
-
-## 📊 GitHub 数据 | GitHub Analytics
+## GitHub 数据 | Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=luffy-111&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=transparent&locale=cn" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luffy-111&layout=compact&hide_border=true&theme=transparent&locale=cn&langs_count=8" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=luffy-111&hide_border=true&theme=transparent&locale=zh_Hans" alt="GitHub Streak" />
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=luffy-111&amp;show_icons=true&amp;hide_rank=true&amp;hide=prs,issues,contribs&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=7DD3FC&amp;text_color=C9D1D9&amp;icon_color=38BDF8&amp;locale=cn" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=luffy-111&amp;show_icons=true&amp;hide_rank=true&amp;hide=prs,issues,contribs&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=0369A1&amp;text_color=24292F&amp;icon_color=0369A1&amp;locale=cn" alt="GitHub 统计数据" />
+</picture>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=luffy-111&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=7DD3FC&amp;text_color=C9D1D9&amp;locale=cn&amp;langs_count=6" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luffy-111&amp;layout=compact&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=0369A1&amp;text_color=24292F&amp;locale=cn&amp;langs_count=6" alt="仓库语言分布" />
+</picture>
 </div>
 
 ---
 
 <div align="center">
 
-**持续构建，持续验证，持续进步。**
+**持续构建 · 持续验证 · 持续进步**
 
-*Build with purpose. Learn by shipping.*
+<sub>Build with purpose. Learn by shipping.</sub>
 
 </div>
